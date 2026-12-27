@@ -2,7 +2,7 @@
 
 Desenvolvedor em formação com foco em **Backend Python (FastAPI, PostgreSQL e Docker)**. Gosto de transformar problemas reais em sistemas bem estruturados, seguros, testados e com documentação clara.
 
-Atualmente curso Engenharia de Software no Rio de Janeiro e busco uma oportunidade de **estágio ou posição júnior em desenvolvimento backend**.
+Atualmente curso Engenharia de Software e busco uma oportunidade de **estágio ou posição júnior em desenvolvimento backend (remoto)**.
 
 🌐 **[Portfólio online → portifolio-isaias-dev.vercel.app](https://portifolio-isaias-dev.vercel.app)**
 
@@ -61,5 +61,5 @@ Site pessoal construído em React, TypeScript strict, Vite e Tailwind CSS, integ
 ## 🤝 Contato
 
 - **Portfólio:** [portifolio-isaias-dev.vercel.app](https://portifolio-isaias-dev.vercel.app)
-- **LinkedIn:** [linkedin.com/in/isaias-morais-058914305](https://www.linkedin.com/in/isaias-morais-058914305)
+- **LinkedIn:** [linkedin.com/in/isaias-morais-dev](https://www.linkedin.com/in/isaias-morais-dev)
 - **E-mail:** [isaiasmoraisdelima@gmail.com](mailto:isaiasmoraisdelima@gmail.com)
